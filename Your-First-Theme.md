@@ -1,5 +1,3 @@
-# Creating your first theme
-
 When you first load Reddit without a template for the given page, you may see a
 "No template found" error. The following guide will help you create one.
 
