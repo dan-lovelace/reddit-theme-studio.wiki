@@ -68,12 +68,22 @@ A list of subreddit objects with the following properties
 
 ## Handlebars helpers
 
+- `add` - Adds two numbers
+  - Usage: `{{add 1 2}}`
 - `capitalize` - Capitalizes the first letter of a string
   - Usage: `{{capitalize title}}`
+- `ifeq` - Compares two values for equality
+  - Usage: `{{#ifeq 1 1}}Is equal{{else}}Is not equal{{/if}}`
 - `ifnotend` - Determines whether a given index is at the end of a list. Helpful
   for inserting dividers between elements.
   - Usage: `{{#ifnotend @index subreddits.length}}|{{/ifnotend}}`
+- `ifnoteq` - Compares two values for inequality
+  - Usage: `{{#ifnoteq 1 2}}Is not equal{{else}}Is equal{{/ifnoteq}}`
+- `inject` - Compiles raw HTML using Handlebars
+  - Usage: `{{inject data.body_html}}`
 - `prettyDate` - Converts a UTC date to humanized form (i.e. `6 hours ago`)
   - Usage: `{{prettyDate created_utc}}`
+- `times` - Multiplies two values
+  - Usage: `{{times 1 2}}`
 - `truncate` - Shortens a given string with ellipsis
   - Usage: `{{truncate url}}`
