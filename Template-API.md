@@ -34,6 +34,10 @@ Data currently loaded from the JSON API. Varies between view.
 - `children[i].data.ups` - Number of upvotes
 - `children[i].data.url` - Post URL
 - `dist` - The number of posts returned
+- `limit` - The number of posts to display
+- `nextUrl` - URL to the next page
+- `prevUrl` - URL to the previous page
+- `page` - Page number
 
 ### Comments
 
@@ -50,9 +54,10 @@ Data currently loaded from the JSON API. Varies between view.
 
 ## `logo`
 
-Logo variations
+Reddit logo variations
 
-- `white` - Flat white logo. Only supported option right now.
+- `color` - Default logo
+- `white` - Flat white logo
 
 ## `subreddits`
 
