@@ -26,9 +26,12 @@ Data currently loaded from the JSON API. Varies between view.
 - `children[i].data.author` - Post author
 - `children[i].data.created_utc` - Post creation time in UTC format
 - `children[i].data.downs` - Number of downvotes
+- `children[i].data.media.reddit_video?.fallback_url` - [optional] URL to preview video
 - `children[i].data.num_comments` - Number of comments
 - `children[i].data.permalink` - Post pathname
+- `children[i].data.preview?.images.source.url` - [optional] URL to preview image
 - `children[i].data.subreddit` - Post's subreddit name
+- `children[i].data.subreddit_name_prefixed` - Post's subreddit name with prefix
 - `children[i].data.thumbnail` - Image thumbnail source
 - `children[i].data.title` - Post title
 - `children[i].data.ups` - Number of upvotes
