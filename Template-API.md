@@ -36,8 +36,8 @@ Data currently loaded from the JSON API. Varies between view.
 - `dist` - The number of posts returned
 - `limit` - The number of posts to display
 - `nextUrl` - URL to the next page
-- `prevUrl` - URL to the previous page
 - `page` - Page number
+- `prevUrl` - URL to the previous page
 
 ### Comments
 
