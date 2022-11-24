@@ -198,5 +198,6 @@ styles and save.
 ```
 
 You've successfully built your first theme! We've kept things very basic for
-this guide but there are lots of options available. Review the Template API docs
-below or check out premade themes in the `packages/core/src/themes` directory.
+this guide but there are lots of options available. Review the
+[Template API](https://github.com/dan-lovelace/reddit-theme-studio/wiki/Template-API)
+docs or check out pre-made themes in the `packages/core/src/themes` directory.
