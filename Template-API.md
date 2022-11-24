@@ -58,7 +58,7 @@ _All fields from [Subreddit data](#subreddit) excluding pagination_
 - `children[i].data.body` - Comment body
 - `children[i].data.body_html` - Raw body HTML (use `inject` helper to render)
 - `children[i].data.created_utc` - Comment creation time in UTC format
-- `children[i].data.id` - Comment ID
+- `children[i].data.id` - Comment ID (useful for anchoring between comments)
 - `children[i].data.replies` - Comment replies that take the same shape as
   comments
 - `children[i].data.ups` - Number of upvotes
