@@ -47,9 +47,12 @@ Data currently loaded from the JSON API. Varies between view.
 - `children[i].data` - Data associated with the given comment
 - `children[i].data.author` - Comment author
 - `children[i].data.body` - Comment body
+- `children[i].data.body_html` - Raw body HTML (use `inject` helper to render)
 - `children[i].data.created_utc` - Comment creation time in UTC format
+- `children[i].data.id` - Comment ID
 - `children[i].data.replies` - Comment replies that take the same shape as
   comments
+- `children[i].data.ups` - Number of upvotes
 - `dist` - The number of comments
 
 ## `logo`
