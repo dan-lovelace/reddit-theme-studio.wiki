@@ -14,7 +14,7 @@ feel free to check out their documentation for more info. Let's get to it.
 
 First, navigate to the Reddit homepage (https://reddit.com or
 https://old.reddit.com) or any subreddit. With the Subreddit view selected on
-the HTML tab, paste the following content into the text editor then click Apply.
+the HTML tab, paste the following content into the text editor then click Save.
 
 ```hbs
 <div class="page-layout">
@@ -62,7 +62,7 @@ pretty yet, let's add some styles.
 
 ## Styles
 
-Select the CSS tab, paste in the following content then click Apply.
+Select the CSS tab, paste in the following content then click Save.
 
 ```css
 .page-layout {
@@ -150,7 +150,7 @@ view on the HTML tab and paste the following content into the Layout field.
 ## Comments - Partial
 
 With your Comments layout in place, paste the following into the Partial input
-then click Apply.
+then click Save.
 
 ```hbs
 {{#each children}}
@@ -177,7 +177,7 @@ Alright, now we have some comments on the page. Time to give them some style.
 ## Comments - Style
 
 Select the CSS tab again and paste the following onto the end of the existing
-styles and apply.
+styles and save.
 
 ```css
 .comments-layout {
