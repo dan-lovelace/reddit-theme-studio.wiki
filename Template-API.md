@@ -44,6 +44,12 @@ Data currently loaded from the JSON API. Varies between view.
 
 ### Comments
 
+#### `post`
+
+_All fields from [Subreddit data](#subreddit)_
+
+#### `comments`
+
 - `after` - Hash to the next page
 - `before` - Hash to the previous page
 - `children` - A list of comment objects
