@@ -46,7 +46,7 @@ Data currently loaded from the JSON API. Varies between view.
 
 #### `post`
 
-_All fields from [Subreddit data](#subreddit)_
+_All fields from [Subreddit data](#subreddit) excluding pagination_
 
 #### `comments`
 
